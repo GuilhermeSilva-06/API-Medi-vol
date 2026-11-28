@@ -1,5 +1,6 @@
 package medi.voll.api.controller;
 
+import medi.voll.api.medico.CadMedico;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -8,7 +9,7 @@ public class MedicoController {
 
 
     @PostMapping
-    public void cadastrar( @RequestBody String json){
-        System.out.println(json);
+    public void cadastrar( @RequestBody CadMedico dados){
+        System.out.println(dados);
     }
 }
